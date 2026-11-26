@@ -202,12 +202,15 @@ p {
 
 .menu-toggle {
   display: none;
-  width: 2.6rem;
+  min-width: 4.5rem;
   height: 2.6rem;
+  padding: 0 0.85rem;
   border: 1px solid var(--line);
   border-radius: 0.7rem;
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.92);
   color: var(--ink);
+  white-space: nowrap;
+  font-weight: 600;
 }
 
 .hero {
@@ -649,7 +652,7 @@ p {
     padding: 0.85rem;
     border: 1px solid var(--line);
     border-radius: 1rem;
-    background: rgba(243, 246, 244, 0.96);
+    background: #f7faf8;
     box-shadow: var(--shadow);
   }
 
@@ -663,8 +666,15 @@ p {
     padding: 0.85rem 0.9rem;
   }
 
+  .nav-links a {
+    color: var(--ink);
+    opacity: 1;
+    background: transparent;
+  }
+
   .nav-cta {
     justify-content: center;
+    color: var(--white);
   }
 
   .service-item {
