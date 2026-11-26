@@ -144,7 +144,7 @@ export default function App() {
         <section className="hero" id="top">
           <div className="hero-media" aria-hidden="true">
             <img
-              src="/images/hero.jpg"
+              src={`${import.meta.env.BASE_URL}images/hero.jpg`}
               alt=""
               width={2400}
               height={1600}
@@ -215,7 +215,7 @@ export default function App() {
             </div>
             <div className="about-visual">
               <img
-                src="/images/office.jpg"
+                src={`${import.meta.env.BASE_URL}images/office.jpg`}
                 alt="明亮的現代辦公空間"
                 width={1600}
                 height={1201}
