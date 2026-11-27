@@ -4,4 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  // Relative base so the build works on GitHub Pages under /myweb20260918/dizheng/
+  base: './',
 })
